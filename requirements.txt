@@ -1,0 +1,22 @@
+# AI-Powered Financial Data Extraction Tool
+# Python 3.8+
+
+# LLM Providers (install based on your choice)
+groq>=0.4.0
+google-genai>=0.3.0
+anthropic>=0.18.0
+openai>=1.12.0
+
+# PDF Processing
+PyPDF2>=3.0.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+python-dotenv>=1.0.0

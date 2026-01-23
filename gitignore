@@ -1,0 +1,54 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Environment variables
+.env
+.env.local
+*.env
+
+# API Keys (NEVER commit these!)
+*api_key*
+*apikey*
+secrets.json
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+Thumbs.db
+desktop.ini
+
+# Output files (keep examples, ignore generated)
+*.csv
+*.json
+!examples/*.json
+!examples/*.csv
+
+# Large PDF files (users should download their own)
+*.pdf
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Python egg files
+*.egg-info/
+dist/
+build/
